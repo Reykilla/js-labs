@@ -1,0 +1,138 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: lightgray;
+  margin: 0;
+  padding: 30px;
+}
+
+.container {
+  max-width: 460px;
+  margin: 0 auto;
+  background-color: white;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid gray;
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 20px;
+  text-align: center;
+  color: darkblue;
+}
+
+.field {
+  margin-bottom: 14px;
+}
+
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="password"] {
+  width: 100%;
+  padding: 9px 10px;
+  font-size: 15px;
+  box-sizing: border-box;
+  border: 2px solid gray;
+  border-radius: 6px;
+}
+
+input[type="text"]:focus,
+input[type="email"]:focus,
+input[type="password"]:focus {
+  outline: none;
+}
+
+input[type="text"].valid,
+input[type="email"].valid,
+input[type="password"].valid {
+  border-color: green;
+}
+
+input[type="text"].invalid,
+input[type="email"].invalid,
+input[type="password"].invalid {
+  border-color: red;
+}
+
+.checkbox-row {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.checkbox-row label {
+  margin-bottom: 0;
+  font-weight: normal;
+  cursor: pointer;
+}
+
+input[type="checkbox"] {
+  width: 16px;
+  height: 16px;
+  cursor: pointer;
+}
+
+input[type="checkbox"].valid {
+  outline: 2px solid green;
+  outline-offset: 2px;
+}
+
+input[type="checkbox"].invalid {
+  outline: 2px solid red;
+  outline-offset: 2px;
+}
+
+.error {
+  color: red;
+  font-size: 13px;
+  margin: 4px 0 0;
+  min-height: 16px;
+}
+
+.buttons {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+button {
+  flex: 1;
+  padding: 10px 16px;
+  font-size: 15px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  background-color: blue;
+  color: white;
+}
+
+button:hover {
+  background-color: darkblue;
+}
+
+#clearBtn {
+  background-color: gray;
+}
+
+#clearBtn:hover {
+  background-color: dimgray;
+}
+
+#formMessage {
+  margin-top: 14px;
+  margin-bottom: 0;
+  font-size: 16px;
+  font-weight: bold;
+  text-align: center;
+  min-height: 20px;
+}
+
+#formMessage.success {
+  color: green;
+}

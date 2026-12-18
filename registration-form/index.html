@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <title>Лабораторна робота № 15</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="container">
+    <h1>Реєстрація користувача</h1>
+    <form id="registerForm" novalidate>
+      <div class="field">
+        <label for="username">Ім'я</label>
+        <input id="username" type="text" placeholder="Введіть ваше ім'я">
+        <p class="error" id="usernameError"></p>
+      </div>
+
+      <div class="field">
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="example@gmail.com">
+        <p class="error" id="emailError"></p>
+      </div>
+
+      <div class="field">
+        <label for="password">Пароль</label>
+        <input id="password" type="password" placeholder="Мінімум 6 символів">
+        <p class="error" id="passwordError"></p>
+      </div>
+
+      <div class="field">
+        <label for="confirmPassword">Підтвердження пароля</label>
+        <input id="confirmPassword" type="password" placeholder="Повторіть пароль">
+        <p class="error" id="confirmPasswordError"></p>
+      </div>
+
+      <div class="field">
+        <div class="checkbox-row">
+          <input id="agree" type="checkbox">
+          <label for="agree">Погоджуюся з умовами</label>
+        </div>
+        <p class="error" id="agreeError"></p>
+      </div>
+
+      <div class="buttons">
+        <button id="submitBtn" type="submit">Надіслати</button>
+        <button id="clearBtn" type="button">Очистити</button>
+      </div>
+
+      <p id="formMessage"></p>
+    </form>
+  </div>
+</body>
+</html>
